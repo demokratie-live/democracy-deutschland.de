@@ -27,11 +27,17 @@ meta:
   fragment: "!"
 
 # <meta property="og:..."> (og:title is always the page title).
+# url: the address without www. (www. answers with a 301 to it; a redirecting og:url sends
+# Facebook in a circle and it keeps its old preview).
 openGraph:
-  url: "https://www.democracy-deutschland.de/"
+  url: "https://democracy-deutschland.de/"
   type: "article"
   description: "Finde die Taten hinter den Worten. Ganz einfach: Mit dem Wahl-O-Meter – der Wahlhilfe von DEMOCRACY. Hol Dir jetzt zur Bundestagswahl die kostenlose App DEMOCRACY, damit Du Deine Wahlentscheidung nicht nur auf Wahlversprechen stützen musst!"
   image: "https://democracy-deutschland.de/files/images/og-image-2026.jpg"
+  # Pixel size of `image`: update both when the image changes. Facebook shows the image on the
+  # first share only with these values.
+  "image:width": "1200"
+  "image:height": "630"
 
 manifest: "/manifest.json"
 

@@ -13,6 +13,8 @@ export const headSchema = z.object({
     type: z.string(),
     description: z.string(),
     image: z.string(),
+    "image:width": z.string().regex(/^\d+$/),
+    "image:height": z.string().regex(/^\d+$/),
   }),
   manifest: z.string(),
   icons: z.array(

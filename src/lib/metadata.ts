@@ -53,5 +53,7 @@ export async function openGraphTags(page?: PageFrontmatter): Promise<Array<[stri
     ["og:title", page?.title ?? head.title],
     ["og:description", openGraph.description],
     ["og:image", openGraph.image],
+    ["og:image:width", openGraph["image:width"]],
+    ["og:image:height", openGraph["image:height"]],
   ];
 }
