@@ -6,7 +6,7 @@
 # Free text, shown as "Stand: …" and passed to the app unchanged.
 donation_date: "08.12.2026 * 11:56 Uhr"
 # Sponsorships (count) and goal
-donation_paten: 354
+donation_paten: 54
 donation_paten_goal: 2000
 # Monthly donations in euros and goal ("min. Finanzierungsziel/Monat").
 # The percentage is computed at build time.
