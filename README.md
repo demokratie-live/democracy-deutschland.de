@@ -108,7 +108,7 @@ The app only finds the JSON if the site is served at the domain root, see
 
 ## Donation account banner on the start page
 
-The banner "Unser Spendenkonto hat sich geändert" at the top of `/` is the element
+The banner "Unser altes Spendenkonto ist geschlossen" at the top of `/` is the element
 `<DonationAccountNotice … />` in [`content/pages/home.mdx`](content/pages/home.mdx).
 Its texts, IBAN, bank, BIC and links are props there. It slides in after half a
 second, pushes the page down and can be closed; the browser remembers that in

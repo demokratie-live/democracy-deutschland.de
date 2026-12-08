@@ -11,7 +11,7 @@ import { asset } from "@/lib/base-path";
 // be closed; the browser remembers that. Inline styles only, no new global CSS.
 
 /** localStorage key; change it to show the banner again to everyone who closed it. */
-export const DISMISSED_KEY = "donation-account-notice-dismissed";
+export const DISMISSED_KEY = "donation-account-notice-dismissed-2026-11";
 const DELAY = 500;
 const DURATION = 400;
 
