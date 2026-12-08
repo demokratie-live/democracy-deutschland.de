@@ -65,7 +65,9 @@ test("page links rebuild the query like urlencode()", () => {
 
 test("the index of all posts finds what the live search finds (page 1, 2026-10-13)", async () => {
   const index = await buildSearchIndex();
-  const prepared = prepareSearch(index.posts.map((post) => ({ ...post, excerpt: "" })));
+  // the live results are a snapshot: compare the posts that existed then, later ones change the ranks
+  const posts = index.posts.filter((post) => post.date <= "2026-10-13T23:59:59");
+  const prepared = prepareSearch(posts.map((post) => ({ ...post, excerpt: "" })));
   const first = (s: string) => searchPosts(prepared, s).slice(0, 10);
   assert.deepEqual(first("wahl"), [816, 916, 914, 912, 908, 906, 898, 935, 800, 808]);
   assert.deepEqual(first("die wahl"), [816, 916, 914, 912, 908, 906, 898, 843, 851, 873]);
