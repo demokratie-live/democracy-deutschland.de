@@ -40,7 +40,7 @@ Die App bietet:
 - **Informieren:** vergangene, aktuelle und kommende Vorgänge, Anträge und Gesetzgebungsverfahren des Deutschen Bundestages mit den zugehörigen Dokumenten und den offiziellen Abstimmungsergebnissen, Informationen zu Abgeordneten und Wahlkreisen
 - **Abstimmen:** Verifizierte Nutzer:innen können als „virtuelle Abgeordnete" selbst über Vorgänge abstimmen – mit „stimme zu", „enthalte mich" oder „lehne ab". Die App zeigt die Ergebnisse der Community insgesamt und, falls Du einen Wahlkreis wählst, für Deinen Wahlkreis.
 - **Wahl-O-Meter:** ein Vergleich Deines Abstimmungsverhaltens mit dem der Fraktionen und Abgeordneten des Bundestages, ausschließlich auf Deinem Gerät berechnet
-- **Spenden:** die Möglichkeit, den Verein freiwillig zu unterstützen (siehe Ziffer 5) **[OFFEN: Spenden in der App erst mit deren Start in diese Fassung aufnehmen.]**
+- **Spenden:** die Möglichkeit, den Verein freiwillig zu unterstützen (siehe Ziffer 5)
 
 ### 2.2 Datenquellen
 
@@ -60,7 +60,7 @@ Die Nutzung der App ist kostenlos und werbefrei. Ein Anspruch auf bestimmte Funk
 
 ### 3.1 Voraussetzungen
 
-Die Informationsfunktionen stehen allen offen. Zum Abstimmen musst Du Dich verifizieren. Personen unter 16 Jahren benötigen dafür die Zustimmung ihrer Erziehungsberechtigten. **[PRÜFEN: Mindestalter – bisher „7. Lebensjahr vollendet"; mit Ziffer 17 der Datenschutzerklärung abstimmen.]**
+Die Informationsfunktionen stehen allen offen. Zum Abstimmen musst Du Dich verifizieren. Personen unter 16 Jahren benötigen dafür die Zustimmung ihrer Erziehungsberechtigten.
 
 ### 3.2 Nutzerkonto
 
@@ -80,7 +80,7 @@ Dein Konto ist an Dein Gerät und Deine Telefonnummer gebunden. Informiere uns u
 
 ## 4. Abstimmungsgeheimnis
 
-Deine Abstimmungsentscheidung speichern wir auf dem Server nur als Teil von Summen und vermerken, dass Dein Konto teilgenommen hat. Eine Quittung bleibt auf Deinem Gerät. Einzelheiten – auch zu den derzeitigen technischen Einschränkungen – beschreibt unsere [Datenschutzerklärung](/datenschutz/) in Ziffer 8.3.
+Deine Abstimmungsentscheidung speichern wir auf dem Server nur als Teil von Summen und vermerken getrennt davon, dass Dein Konto teilgenommen hat. Ergebnisse zeigen wir erst, wenn mindestens zwei verschiedene Antworten vorliegen. Eine Quittung bleibt auf Deinem Gerät. Einzelheiten – auch zu den Grenzen dieses Schutzes – beschreibt unsere [Datenschutzerklärung](/datenschutz/) in Ziffer 8.3.
 
 ---
 
@@ -102,7 +102,7 @@ Eine monatliche Spende wird jeden Monat am selben Tag wie die erste Abbuchung ei
 
 ### 5.4 Rückerstattung
 
-Eine Spende ist eine Schenkung; ein gesetzliches Widerrufsrecht besteht nicht. Hast Du versehentlich gespendet, melde Dich innerhalb von 14 Tagen unter [contact@democracy-deutschland.de](mailto:contact@democracy-deutschland.de); wir erstatten den Betrag dann in der Regel. Eine bereits ausgestellte Zuwendungsbestätigung verliert damit ihre Gültigkeit. **[PRÜFEN: Kulanzregel und Frist mit dem Vorstand abstimmen.]**
+Eine Spende ist eine Schenkung; ein gesetzliches Widerrufsrecht besteht nicht, und eine freiwillige Erstattung bieten wir nicht an. Gesetzliche Rechte, etwa bei einer nicht von Dir autorisierten Zahlung oder die Erstattung einer SEPA-Lastschrift durch Deine Bank, bleiben unberührt. Wird eine Spende zurückgebucht, verliert eine bereits ausgestellte Zuwendungsbestätigung ihre Gültigkeit.
 
 ### 5.5 Zuwendungsbestätigung
 
@@ -147,7 +147,7 @@ Amtliche Dokumente des Bundestages sind gemeinfrei (§ 5 UrhG). Fotos von Abgeor
 
 ### 8.2 Open Source
 
-DEMOCRACY ist ein Open-Source-Projekt. Der Quellcode der App und des Servers ist auf [GitHub](https://github.com/demokratie-live) veröffentlicht; für ihn gelten die dort angegebenen Lizenzen (z. B. Apache License 2.0). Einzelne Hilfsdienste (z. B. die KI-gestützte Auswertung) sind nicht öffentlich. **[PRÜFEN: Lizenz der App (democracy-client) – im Repository ist keine Lizenzdatei hinterlegt.]** Name, Logo und Marke „DEMOCRACY" sind von diesen Lizenzen nicht umfasst.
+DEMOCRACY ist ein Open-Source-Projekt. Der Quellcode der App und des Servers ist auf [GitHub](https://github.com/demokratie-live) veröffentlicht und steht unter der Apache License 2.0. Einzelne Hilfsdienste (z. B. die KI-gestützte Auswertung) sind nicht öffentlich. Name, Logo und Marke „DEMOCRACY" sind von diesen Lizenzen nicht umfasst.
 
 ### 8.3 Ergebnisse der Community
 
@@ -163,7 +163,7 @@ Wir bemühen uns um eine durchgehende Verfügbarkeit und fehlerfreie Funktion. E
 
 ### 9.2 Haftungsbeschränkung
 
-Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, für Schäden aus der Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz. Bei leichter Fahrlässigkeit haften wir nur bei Verletzung einer wesentlichen Vertragspflicht (Kardinalpflicht), deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung Du regelmäßig vertrauen darfst; in diesem Fall ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Im Übrigen ist die Haftung ausgeschlossen. Da wir unsere Leistungen unentgeltlich erbringen, gelten ergänzend die gesetzlichen Haftungserleichterungen (§§ 521, 599 BGB entsprechend). **[PRÜFEN: Haftungsklausel juristisch prüfen lassen.]**
+Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, für Schäden aus der Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz. Bei leichter Fahrlässigkeit haften wir nur bei Verletzung einer wesentlichen Vertragspflicht (Kardinalpflicht), deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung Du regelmäßig vertrauen darfst; in diesem Fall ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Im Übrigen ist die Haftung ausgeschlossen. Da wir unsere Leistungen unentgeltlich erbringen, gelten ergänzend die gesetzlichen Haftungserleichterungen (§§ 521, 599 BGB entsprechend).
 
 ### 9.3 Richtigkeit der Inhalte
 

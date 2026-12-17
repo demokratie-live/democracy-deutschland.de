@@ -2,10 +2,12 @@
 
 _Stand: November 2026_
 
+**[OFFEN: Diese Fassung beschreibt den Stand nach den technischen Änderungen aus der ToDo-Liste für Manuel (Löschfristen, Protokolle, Telefon-Hash mit Schlüssel, getrennter Teilnahmevermerk, Anzeige ab zwei verschiedenen Antworten, Push-Token, Lizenzdateien). Veröffentlichung zusammen mit dem Start der In-App-Spenden, und erst, wenn diese Änderungen umgesetzt und geprüft sind.]**
+
 ---
 
 > **Präambel:**
-> Der gemeinnützige Verein DEMOCRACY Deutschland e.V. entwickelt mit der App „DEMOCRACY" eine öffentliche Beteiligungsinfrastruktur: Die App informiert Dich über die Vorgänge und Abstimmungen im Deutschen Bundestag und lässt Dich selbst darüber abstimmen. Deine Daten sind für uns kein Wirtschaftsgut, sondern im Sinne des Grundgesetzes zu schützen. Das Abstimmungsgeheimnis ist Kern unserer Arbeit: Deine Abstimmungsentscheidung soll Dir nicht zugeordnet werden können. Wo das technisch derzeit nur eingeschränkt gilt, sagen wir es Dir offen (Ziffer 8.3).
+> Der gemeinnützige Verein DEMOCRACY Deutschland e.V. entwickelt mit der App „DEMOCRACY" eine öffentliche Beteiligungsinfrastruktur: Die App informiert Dich über die Vorgänge und Abstimmungen im Deutschen Bundestag und lässt Dich selbst darüber abstimmen. Deine Daten sind für uns kein Wirtschaftsgut, sondern im Sinne des Grundgesetzes zu schützen. Das Abstimmungsgeheimnis ist Kern unserer Arbeit: Deine Abstimmungsentscheidung soll Dir nicht zugeordnet werden können. Wo dieser Schutz Grenzen hat, sagen wir es Dir offen (Ziffer 8.3).
 >
 > Wir verarbeiten Deine Daten nach der Datenschutz-Grundverordnung (DS-GVO), dem Bundesdatenschutzgesetz (BDSG) und dem Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG) und folgen dabei dem Grundsatz der Datensparsamkeit. Mit dieser Datenschutzerklärung informieren wir Dich, welche Daten wir bei der Nutzung der App, unserer Website und unserer Spendenangebote verarbeiten und welche Rechte Du hast.
 >
@@ -23,8 +25,6 @@ Vereinsregister: Amtsgericht Göttingen, VR 201924
 Kontakt: [www.democracy-deutschland.de](/) | Telefon: +49 176 470 40 213 | E-Mail: [contact@democracy-deutschland.de](mailto:contact@democracy-deutschland.de)
 
 Datenschutz-Kontakt: [contact@democracy-deutschland.de](mailto:contact@democracy-deutschland.de)
-
-**[OFFEN: Ist ein Datenschutzbeauftragter benannt? Falls ja, Name/Kontakt ergänzen; falls nein (keine Pflicht nach § 38 BDSG), diesen Satz streichen.]**
 
 ---
 
@@ -58,7 +58,7 @@ Wir verarbeiten personenbezogene Daten nur, soweit eine Rechtsgrundlage nach Art
 - **Sicherheit und Stabilität** unserer Systeme, Abwehr von Angriffen und Missbrauch sowie Fehleranalyse (Art. 6 Abs. 1 lit. f DS-GVO).
 - **Einwilligungen**, etwa für den Newsletter oder für Systemberechtigungen Deines Geräts (Art. 6 Abs. 1 lit. a DS-GVO, § 25 Abs. 1 TDDDG). Vor einer Einwilligung informieren wir Dich über den Zweck und Dein Widerrufsrecht.
 
-**Politische Meinungen (Art. 9 DS-GVO):** Deine Abstimmungsentscheidung („stimme zu", „enthalte mich", „lehne ab") kann eine politische Meinung erkennen lassen und gehört damit zu den besonderen Kategorien personenbezogener Daten. Wir speichern sie nur als Teil von Summen; die derzeitigen technischen Einschränkungen beschreibt Ziffer 8.3. Die Verarbeitung erfolgt, weil Du die Abstimmung ausdrücklich selbst auslöst (Art. 9 Abs. 2 lit. a DS-GVO). **[PRÜFEN: Rechtsgrundlage nach Art. 9 Abs. 2 DS-GVO und Form der ausdrücklichen Einwilligung – auch für den Export der Stimmen (Ziffer 8.3) – durch Rechtsberatung bestätigen lassen.]**
+**Politische Meinungen (Art. 9 DS-GVO):** Deine Abstimmungsentscheidung („stimme zu", „enthalte mich", „lehne ab") kann eine politische Meinung erkennen lassen und gehört damit zu den besonderen Kategorien personenbezogener Daten. Wir speichern sie nur als Teil von Summen; die Grenzen dieses Schutzes beschreibt Ziffer 8.3. Die Verarbeitung erfolgt, weil Du die Abstimmung ausdrücklich selbst auslöst (Art. 9 Abs. 2 lit. a DS-GVO).
 
 ---
 
@@ -70,7 +70,7 @@ Wir geben Deine Daten nur weiter, wenn es gesetzlich erlaubt ist, Du eingewillig
 
 Innerhalb des Vereins erhalten nur die Personen Zugriff auf Deine Daten, die ihn für Betrieb, Support oder die Erfüllung gesetzlicher Pflichten benötigen.
 
-Für den Betrieb setzen wir Dienstleister ein – insbesondere für Hosting, SMS-Versand, E-Mail-Versand und Zahlungsabwicklung (siehe Ziffer 16). Soweit sie Daten in unserem Auftrag verarbeiten, haben wir mit ihnen Verträge zur Auftragsverarbeitung nach Art. 28 DS-GVO geschlossen. **[OFFEN: Abschluss der Auftragsverarbeitungsverträge (DigitalOcean, SMS-Anbieter, E-Mail-Anbieter, Website-Hosting) bestätigen.]** Einige Anbieter – z. B. Stripe, PayPal, Apple und Google – handeln teilweise als eigene Verantwortliche; darauf weisen wir jeweils hin.
+Für den Betrieb setzen wir Dienstleister ein – insbesondere für Hosting, SMS-Versand, E-Mail-Versand und Zahlungsabwicklung (siehe Ziffer 16). Soweit sie Daten in unserem Auftrag verarbeiten, haben wir mit ihnen Verträge zur Auftragsverarbeitung nach Art. 28 DS-GVO geschlossen. Einige Anbieter – z. B. Stripe, PayPal, Apple und Google – handeln teilweise als eigene Verantwortliche; darauf weisen wir jeweils hin.
 
 ### 4.2 Drittlandübermittlung
 
@@ -84,15 +84,14 @@ Einige unserer Dienstleister haben ihren Sitz in den USA oder können Daten dort
 
 Wir speichern Deine Daten nur so lange, wie es für den jeweiligen Zweck erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Im Einzelnen:
 
-- **Gerätekennung, verifizierte Telefonnummer (als Hashwert) und Nutzerkonto:** bis Du die Löschung verlangst (siehe Ziffer 10). **[OFFEN: Automatische Löschung inaktiver Konten festlegen, z. B. nach 24 Monaten ohne Nutzung.]**
-- **Verifizierungsvorgänge** (SMS-Code, Zeitpunkte): **[OFFEN: Derzeit ohne automatische Löschung. Empfehlung: Löschung spätestens 30 Tage nach Abschluss bzw. Ablauf des Codes – vor Veröffentlichung technisch umsetzen.]**
+- **Gerätekennung, verifizierte Telefonnummer (als Hashwert) und Nutzerkonto:** bis Du die Löschung verlangst (siehe Ziffer 10). Inaktive Konten löschen wir nicht automatisch.
+- **Verifizierungsvorgänge** (SMS-Code, Zeitpunkte): 30 Tage nach Abschluss der Verifizierung bzw. nach Ablauf des Codes.
 - **Abstimmungsergebnisse:** dauerhaft als Summen je Vorgang und Wahlkreis. Der Vermerk, _dass_ Du an einer Abstimmung teilgenommen hast, die Liste Deiner Aktivitäten und Deine Benachrichtigungseinstellungen werden mit Deinem Konto gelöscht.
-- **Replikationsprotokoll der Datenbank (Oplog):** Jede Änderung der Datenbank – auch die Stimmabgabe – wird für die Replikation zwischen den Datenbankservern protokolliert, bis der feste Speicherplatz des Protokolls überschrieben wird. **[OFFEN: Zeitfenster bestimmen und begrenzen; siehe Ziffer 8.3.]**
-- **Datensicherungen und Altbestände:** **[OFFEN: Gibt es Datenbank-Sicherungen bzw. alte Datenträger (DigitalOcean-Volumes, Datenbank der früheren Website auf dem Webserver mit Kontaktanfragen, alten Newsletter-Adressen, Beta-Testern)? Löschen oder mit Frist nennen.]**
-- **Push-Token aus früheren App-Versionen:** **[OFFEN: Derzeit ohne Löschung gespeichert – löschen, siehe Ziffer 13.]**
-- **Server-Protokolle mit IP-Adresse:** **[OFFEN: Aufbewahrungsdauer der Ingress-/Server-Logs bei DigitalOcean und des Website-Hostings angeben, Empfehlung höchstens 14 Tage.]**
-- **Fehlerprotokolle des Servers** (technische Kennungen, z. B. Stripe-IDs; keine Telefonnummern, Stimmen oder E-Mail-Adressen): **[OFFEN: Löschfrist festlegen; derzeit ohne automatische Löschung. Außerdem schreibt der Server bei der Verifizierung Bestätigungscodes und Hashwerte in seine Konsolenausgabe – entfernen.]**
-- **Spenden:** Zahlungs- und Buchungsdaten bewahren wir gemäß den steuer- und handelsrechtlichen Fristen auf (je nach Unterlage 6, 8 oder 10 Jahre nach § 147 AO und § 257 HGB). Unser Spendendienst hat keine eigene Datenbank: Die Daten einer Spende liegen bei Stripe, bei einer Dauerspende dort auch der Hashwert Deines Spender-Schlüssels (Ziffer 11.1). Der Dienst protokolliert technische Kennungen (z. B. Stripe-IDs), aber keine IP-Adressen, E-Mail-Adressen oder Namen. **[OFFEN: Löschfrist für Kundendaten bei Stripe (E-Mail, Name, Anschrift, Zahlungsart, Hashwert des Spender-Schlüssels) festlegen; Aufbewahrungsdauer der Protokolle im Cluster nennen.]**
+- **Replikationsprotokoll der Datenbank (Oplog):** Jede Änderung der Datenbank wird für die Replikation zwischen den Datenbankservern protokolliert, bis der feste Speicherplatz des Protokolls überschrieben wird (siehe Ziffer 8.3). **[OFFEN (Manuel): Läuft die Produktions-Datenbank als Replica Set? Zeitfenster des Protokolls nennen; falls kein Replica Set, Punkt streichen.]**
+- **Datensicherungen und Altbestände:** **[OFFEN (Manuel): Gibt es Datenbank-Sicherungen bzw. alte Datenträger (DigitalOcean-Volumes, Datenbank der früheren Website auf dem Webserver mit Kontaktanfragen, alten Newsletter-Adressen, Beta-Testern)? Löschen oder mit Frist nennen.]**
+- **Server-Protokolle mit IP-Adresse** (App-Infrastruktur und Website): höchstens 14 Tage.
+- **Fehlerprotokolle des Servers** (technische Kennungen, z. B. Stripe-IDs; keine Telefonnummern, Bestätigungscodes, Hashwerte, Stimmen oder E-Mail-Adressen): höchstens 14 Tage.
+- **Spenden:** Zahlungs- und Buchungsdaten bewahren wir gemäß den steuer- und handelsrechtlichen Fristen auf (je nach Unterlage 6, 8 oder 10 Jahre nach § 147 AO und § 257 HGB). Unser Spendendienst hat keine eigene Datenbank: Die Daten einer Spende liegen bei Stripe, bei einer Dauerspende dort auch der Hashwert Deines Spender-Schlüssels (Ziffer 11.1). Der Dienst protokolliert technische Kennungen (z. B. Stripe-IDs), aber keine IP-Adressen, E-Mail-Adressen oder Namen. Deine Kundendaten bei Stripe (E-Mail-Adresse, Name, Anschrift, Zahlungsart, Hashwert des Spender-Schlüssels) löschen wir, sobald die längste für sie geltende Aufbewahrungsfrist abgelaufen ist.
 - **Newsletter:** bis zur Abmeldung.
 - **E-Mail-Anfragen:** bis zur abschließenden Bearbeitung, danach im Rahmen gesetzlicher Aufbewahrungspflichten.
 
@@ -122,7 +121,7 @@ Welche Daten wir verarbeiten, hängt davon ab, ob Du nur unsere Website besuchst
 
 Beim Start der App und bei jeder Anfrage an unseren Server verarbeiten wir:
 
-- eine **Gerätekennung**: Die App bildet aus der Geräte-ID Deines Smartphones einen nicht umkehrbaren Hashwert (SHA-256); nur dieser wird übertragen und bei uns ein weiteres Mal gehasht gespeichert
+- eine **Gerätekennung**: Die App bildet aus der Geräte-ID Deines Smartphones einen nicht umkehrbaren Hashwert (SHA-256); nur dieser wird übertragen und bei uns mit einem geheimen Schlüssel (HMAC) ein weiteres Mal gehasht gespeichert
 - App-Version und Plattform (iOS/Android)
 - die **IP-Adresse** Deines Geräts und den Zeitpunkt der Anfrage (technisch notwendig, in Server-Protokollen)
 - von Dir gewählte Einstellungen, z. B. Benachrichtigungswünsche
@@ -142,22 +141,23 @@ Zur Verifizierung gibst Du Deine Mobilfunknummer ein. Wir verarbeiten:
 - den **Bestätigungscode** und die Zeitpunkte des Verifizierungsvorgangs
 - die Verknüpfung zwischen Gerätekennung und Telefonnummer (Hashwerte), damit jede Telefonnummer nur einmal abstimmen kann
 
-Bitte beachte: Der Hashwert einer Telefonnummer lässt sich mit geringem Aufwand zurückrechnen, weil es nur begrenzt viele Telefonnummern gibt. Wir behandeln ihn deshalb als **pseudonymisiertes** personenbezogenes Datum, nicht als anonym. **[OFFEN: Hash mit geheimem Schlüssel (HMAC) absichern.]**
+Bitte beachte: Einen einfachen Hashwert einer Telefonnummer könnte man mit geringem Aufwand zurückrechnen, weil es nur begrenzt viele Telefonnummern gibt. Auf dem Server hashen wir den Wert, den die App sendet, deshalb ein weiteres Mal mit einem geheimen Schlüssel (HMAC), den nur unser Server kennt. Wir behandeln das Ergebnis trotzdem als **pseudonymisiertes** personenbezogenes Datum, nicht als anonym.
 
-Brichst Du die Verifizierung ab, bleibt die eingegebene Nummer bis zu einem neuen Versuch lokal in der App gespeichert. **[OFFEN: lokal löschen.]**
+Brichst Du die Verifizierung ab, löscht die App die eingegebene Nummer sofort von Deinem Gerät.
 
 ### 8.3 Bei Abstimmungen und im Wahl-O-Meter
 
 Wenn Du abstimmst, soll Deine Entscheidung Dir nicht zugeordnet werden können:
 
 - Auf dem Server wird Deine Entscheidung nur zu den **Summen** des jeweiligen Vorgangs addiert – gesamt und, falls Du einen Wahlkreis gewählt hast, für diesen Wahlkreis. Im gespeicherten Datensatz steht nicht, welche Entscheidung von welchem Konto stammt.
-- Im selben Schritt vermerken wir, **dass** Dein Konto an diesem Vorgang teilgenommen hat, damit niemand mehrfach abstimmt. Außerdem speichern wir zu Deinem Konto, an welchen Vorgängen Du aktiv warst, und – wenn Du Benachrichtigungen zu Ergebnissen aktiviert hast – die Vorgänge, denen Du folgst.
+- Getrennt davon vermerken wir, **dass** Dein Konto an diesem Vorgang teilgenommen hat, damit niemand mehrfach abstimmt, und zählen den Vorgang zu Deinen Aktivitäten.
 - Eine **Quittung Deiner Entscheidung** speichern wir nur auf Deinem Gerät. Das Wahl-O-Meter wertet ausschließlich diese lokalen Daten aus; an den Server gehen dafür nur die Kennungen der Vorgänge.
 
-**Derzeitige Einschränkungen – bitte beachten:**
+**Grenzen dieses Schutzes – bitte beachten:**
 
-- Summe und Teilnahmevermerk werden in **einer** Datenbankoperation geschrieben. Das Replikationsprotokoll der Datenbank (Oplog) hält diese Operation fest, bis es überschrieben wird. Solange kann jemand mit direktem Zugriff auf die Datenbank Deine Entscheidung (samt Wahlkreis) Deinem Konto zuordnen. Zugriff haben nur die Administrator:innen des Vereins. **[OFFEN: technisch beheben (Vermerk und Summen getrennt und zeitversetzt schreiben, Protokollfenster begrenzen) und Zeitraum hier nennen.]**
-- Die Summen je Wahlkreis veröffentlichen wir ohne Mindestanzahl. Haben in einem Wahlkreis nur sehr wenige Personen abgestimmt, kann man daraus auf einzelne Entscheidungen schließen. **[OFFEN: Mindestanzahl für die Anzeige einführen.]**
+- Ergebnisse zeigen wir – gesamt und je Wahlkreis – erst, wenn mindestens **zwei verschiedene Antworten** eingegangen sind. So verrät kein einstimmiges Ergebnis die Entscheidung einer Person, von der man weiß, dass sie abgestimmt hat.
+- Die angezeigten Zahlen werden **sofort** aktualisiert. Wer weiß, dass Du gerade abstimmst, und die Zahlen davor und danach vergleicht, kann Deine Entscheidung erkennen – besonders in Wahlkreisen mit wenigen Stimmen.
+- Das Replikationsprotokoll der Datenbank (Oplog) hält fest, in welcher Reihenfolge Änderungen geschehen. Wer direkten Zugriff darauf hat – das sind nur die Administrator:innen des Vereins –, könnte daraus einzelne Entscheidungen Konten zuordnen, bis das Protokoll überschrieben ist (siehe Ziffer 5).
 
 **Deine Quittungen auf dem Gerät:** Sie liegen im Schlüsselbund Deines Geräts. Unter iOS können sie eine Neuinstallation und eine Geräte-Wiederherstellung überstehen; beim Gerätewechsel oder Löschen der App können sie verloren gehen – wir können sie nicht wiederherstellen. Unter „Einstellungen → Stimmen übertragen" kannst Du sie als Datei (mit Wahlkreis) exportieren und auf einem anderen Gerät importieren. Den Weg der Übertragung (z. B. E-Mail oder Messenger) wählst Du selbst; der gewählte Dienst erhält dabei Deine Abstimmungsentscheidungen.
 
@@ -177,13 +177,13 @@ Diese Daten dienen der Auslieferung der Website, der Sicherheit (insbesondere Ab
 
 ### 8.5 Browser-Version (democracy-app.de)
 
-Die Browser-Version unter democracy-app.de nutzt dieselben Schnittstellen wie die App und speichert Zugangsdaten und Einstellungen im lokalen Speicher Deines Browsers (localStorage). **[PRÜFEN: welche Kennung sie statt der Geräte-ID verwendet und welche Daten sie speichert.]**
+Die Browser-Version unter democracy-app.de zeigt die Inhalte der App zum Lesen; Verifizieren und Abstimmen sind dort nicht möglich. Sie fragt unsere Schnittstellen über ihren eigenen Server ab, ohne Gerätekennung, Zugangs-Token oder Cookies. Im lokalen Speicher Deines Browsers (localStorage) merkt sie sich nur, bis wann Du den Spendenhinweis ausgeblendet hast. Beim Aufruf entstehen Server-Protokolle wie in Ziffer 8.1 beschrieben.
 
 ---
 
 ## 9. Kontaktaufnahme per E-Mail (Art. 6 Abs. 1 lit. a, b DS-GVO)
 
-Wenn Du uns per E-Mail schreibst – auch über die Kontakt- und Mithelfen-Links unserer Website, die Dein E-Mail-Programm öffnen –, verarbeiten wir die mitgeteilten Daten nur zur Bearbeitung Deiner Anfrage und für Anschlussfragen. **[OFFEN: Falls auf der Website Formular-Endpunkte (`NEXT_PUBLIC_*_ENDPOINT`) aktiviert werden: Empfänger und Speicherort ergänzen.]**
+Wenn Du uns per E-Mail schreibst – auch über die Kontakt- und Mithelfen-Links unserer Website, die Dein E-Mail-Programm öffnen –, verarbeiten wir die mitgeteilten Daten nur zur Bearbeitung Deiner Anfrage und für Anschlussfragen.
 
 ---
 
@@ -191,13 +191,13 @@ Wenn Du uns per E-Mail schreibst – auch über die Kontakt- und Mithelfen-Links
 
 Für die Nutzung der App brauchst Du weder Namen noch E-Mail-Adresse noch Passwort. Dein Nutzerkonto ist an Deine Gerätekennung und – nach der Verifizierung – an Deine Telefonnummer (als Hashwert) gebunden. Die App erhält ein Zugangs-Token (gültig einen Tag, erneuerbar für sieben Tage), das auf Deinem Gerät gespeichert wird.
 
-**Löschung:** Eine Löschfunktion in der App gibt es derzeit nicht. Schreib uns an [contact@democracy-deutschland.de](mailto:contact@democracy-deutschland.de) mit dem Betreff „Konto löschen" und der Telefonnummer, mit der Du Dich verifiziert hast. Wir löschen dann Konto, Gerätekennung, Telefonnummer (Hashwert), Verifizierungsdaten, Teilnahmevermerke, Aktivitäten, Benachrichtigungseinstellungen und gespeicherte Push-Token. Die Abstimmungssummen bleiben bestehen. Daten, die wir aus gesetzlichen Gründen aufbewahren müssen (z. B. zu Spenden), sperren wir bis zum Fristablauf. Hast Du Dich nicht verifiziert, können wir Dein Konto Dir nicht sicher zuordnen. **[OFFEN: Löschfunktion in der App – Apple verlangt sie für Apps mit Konto –, Löschweg für nicht verifizierte Konten, dokumentierter interner Löschprozess.]**
+**Löschung:** Eine Löschfunktion in der App gibt es derzeit nicht. Schreib uns an [contact@democracy-deutschland.de](mailto:contact@democracy-deutschland.de) mit dem Betreff „Konto löschen" und der Telefonnummer, mit der Du Dich verifiziert hast. Wir löschen dann Konto, Gerätekennung, Telefonnummer (Hashwert), Verifizierungsdaten, Teilnahmevermerke, Aktivitäten, Benachrichtigungseinstellungen. Die Abstimmungssummen bleiben bestehen. Daten, die wir aus gesetzlichen Gründen aufbewahren müssen (z. B. zu Spenden), sperren wir bis zum Fristablauf. Hast Du Dich nicht verifiziert, können wir Dein Konto Dir nicht sicher zuordnen.
 
 ---
 
 ## 11. Spenden und Bezahlsysteme (Art. 6 Abs. 1 lit. b, c DS-GVO)
 
-Du kannst DEMOCRACY freiwillig mit einer Spende unterstützen. Spenden sind technisch und organisatorisch **von Deinem Nutzerkonto und Deinen Abstimmungen getrennt**: Anfragen an unsere Spenden-Schnittstelle und die Abfrage des Spendenstands senden keine Gerätekennung, keine Telefonnummer, kein Zugangs-Token und keine Cookies. Für die Spenden-Schnittstelle ist die Protokollierung von IP-Adressen abgeschaltet; nur bei Serverfehlern kann das Fehlerprotokoll des Webservers sie kurzzeitig enthalten. Um Missbrauch zu begrenzen, zählt der Spendendienst Zahlungsversuche je IP-Adresse; dafür hält er die Adresse nur als täglich wechselnden Hashwert im Arbeitsspeicher. **[OFFEN: Spenden in der App sind noch nicht freigeschaltet – diesen Abschnitt mit dem Start veröffentlichen.]**
+Du kannst DEMOCRACY freiwillig mit einer Spende unterstützen. Spenden sind technisch und organisatorisch **von Deinem Nutzerkonto und Deinen Abstimmungen getrennt**: Anfragen an unsere Spenden-Schnittstelle und die Abfrage des Spendenstands senden keine Gerätekennung, keine Telefonnummer, kein Zugangs-Token und keine Cookies. Für die Spenden-Schnittstelle ist die Protokollierung von IP-Adressen abgeschaltet; nur bei Serverfehlern kann das Fehlerprotokoll des Webservers sie kurzzeitig enthalten. Um Missbrauch zu begrenzen, zählt der Spendendienst Zahlungsversuche je IP-Adresse; dafür hält er die Adresse nur als täglich wechselnden Hashwert im Arbeitsspeicher.
 
 ### 11.1 Spenden in der App
 
@@ -221,7 +221,7 @@ Zahlungsdaten sind nach dem US-EU Data Privacy Framework (Stripe, PayPal) bzw. d
 
 ## 12. Newsletter (Art. 6 Abs. 1 lit. a DS-GVO)
 
-Über unsere Website kannst Du einen kostenlosen Newsletter abonnieren. Dafür verarbeiten wir Deine E-Mail-Adresse, gegebenenfalls Deinen Namen sowie die Zeitpunkte von Anmeldung und Bestätigung. Den Newsletter versenden wir mit der Open-Source-Software **listmonk** (listmonk.democracy-app.de). **[OFFEN: Wo läuft listmonk (DigitalOcean?), ist Double-Opt-in aktiv, welcher SMTP-Anbieter versendet? Die Newsletter-Vorlagen laden Schriften von Google Fonts – lokal einbinden oder hier nennen.]**
+Über unsere Website kannst Du einen kostenlosen Newsletter abonnieren. Dafür verarbeiten wir Deine E-Mail-Adresse, gegebenenfalls Deinen Namen sowie die Zeitpunkte von Anmeldung und Bestätigung. Den Newsletter versenden wir mit der Open-Source-Software **listmonk** (listmonk.democracy-app.de). Unsere Newsletter enthalten keine Zählpixel und kein Link-Tracking und laden keine Schriften oder sonstigen Inhalte von Drittanbietern; Bilder kommen von newsletter-files.democracy-app.de. **[OFFEN (Manuel): Wo laufen listmonk und newsletter-files (DigitalOcean?), ist Double-Opt-in aktiv, welcher SMTP-Anbieter versendet?]**
 
 Du kannst den Newsletter jederzeit über den Abmeldelink in jeder E-Mail abbestellen und damit Deine Einwilligung widerrufen.
 
@@ -229,9 +229,9 @@ Du kannst den Newsletter jederzeit über den Abmeldelink in jeder E-Mail abbeste
 
 ## 13. Push-Benachrichtigungen
 
-Derzeit versenden wir **keine Push-Benachrichtigungen**, und die aktuelle App überträgt keine Push-Token an unsere Server. Falls Du in den Einstellungen Benachrichtigungen erlaubst, betrifft das nur die Berechtigung auf Deinem Gerät. Sollten wir Push-Benachrichtigungen wieder einführen, informieren wir Dich vorher und holen Deine Einwilligung ein.
+Wir versenden **keine Push-Benachrichtigungen**. Push-Token (Kennungen von Apple bzw. Google für Dein Gerät) aus früheren App-Versionen haben wir gelöscht, und wir nehmen keine neuen mehr an. Falls Du in den Einstellungen Benachrichtigungen erlaubst, betrifft das nur die Berechtigung auf Deinem Gerät. Sollten wir Push-Benachrichtigungen wieder einführen, informieren wir Dich vorher und holen Deine Einwilligung ein.
 
-Aus früheren App-Versionen können Push-Token (Kennungen von Apple bzw. Google für Dein Gerät) bei uns gespeichert sein; ältere App-Versionen können sie weiterhin übermitteln. **[OFFEN: gespeicherte Token löschen und die Annahme abschalten.]** Die Android-App enthält die Push-Komponente von Google (Firebase Cloud Messaging). **[PRÜFEN: ob sie beim Start ein Token bei Google anlegt – falls ja, Google Ireland Ltd. hier als Empfänger nennen.]**
+Die Android-App enthält die Push-Komponente von Google (Firebase Cloud Messaging). Sie ist abgeschaltet: Die App meldet sich beim Start nicht bei Google an und erhält kein Push-Token.
 
 ---
 
@@ -243,7 +243,7 @@ Wir treffen keine Entscheidungen, die ausschließlich auf einer automatisierten 
 
 ## 15. Cookies und andere Technologien (Art. 6 Abs. 1 lit. b, f DS-GVO, § 25 TDDDG)
 
-**Website:** Wir setzen keine Cookies, keine Analyse- oder Tracking-Werkzeuge und keine Schriftarten von Drittanbietern ein. Videos (YouTube) und das Discord-Widget werden erst geladen, wenn Du sie anklickst (siehe Ziffer 16.10 und 16.11). Schließt Du auf der Startseite den Hinweis auf unser Spendenkonto, merkt sich Dein Browser das im lokalen Speicher (localStorage), ohne personenbezogene Daten. **[PRÜFEN: Einordnung nach § 25 Abs. 2 TDDDG.]**
+**Website:** Wir setzen keine Cookies, keine Analyse- oder Tracking-Werkzeuge und keine Schriftarten von Drittanbietern ein. Videos (YouTube) und das Discord-Widget werden erst geladen, wenn Du sie anklickst (siehe Ziffer 16.10 und 16.11). Schließt Du auf der Startseite den Hinweis auf unser Spendenkonto, merkt sich Dein Browser das im lokalen Speicher (localStorage), ohne personenbezogene Daten.
 
 **App:** Die App speichert auf Deinem Gerät nur, was für ihre Funktion erforderlich ist (§ 25 Abs. 2 Nr. 2 TDDDG): im App-Speicher Zugangs-Token, den Hashwert Deiner Telefonnummer und Einstellungen (z. B. gewählter Wahlkreis), im Schlüsselbund Deine Abstimmungsquittungen und – bei einer Dauerspende – den Spender-Schlüssel mit der Nummer der Dauerspende. Für die Gerätekennung greift die App auf die Geräte-ID Deines Smartphones zu und überträgt nur deren Hashwert. Dies ist **keine Werbe-ID**; ein geräte- oder app-übergreifendes Tracking findet nicht statt.
 
@@ -255,17 +255,17 @@ In der App setzen wir **keine** Analyse-, Tracking- oder Absturzberichts-SDKs ei
 
 ### 16.1 DigitalOcean (Hosting der App-Infrastruktur)
 
-Server, Datenbank und Schnittstellen der App sowie der Newsletter-Dienst laufen in einem Kubernetes-Cluster der **DigitalOcean, LLC** (USA) im Rechenzentrum Frankfurt am Main. **[OFFEN: Region FRA1 und Anschrift laut Auftragsverarbeitungsvertrag bestätigen.]**
+Server, Datenbank und Schnittstellen der App sowie der Newsletter-Dienst laufen in einem Kubernetes-Cluster der **DigitalOcean, LLC** (USA) im Rechenzentrum Frankfurt am Main. **[OFFEN (Manuel): Region FRA1 und Anschrift laut Auftragsverarbeitungsvertrag bestätigen.]**
 
 Verarbeitet werden alle in Ziffer 8.1–8.3, 11.1 und 12 genannten serverseitigen Daten sowie Server-Protokolle mit IP-Adressen. DigitalOcean ist nach dem EU-US Data Privacy Framework zertifiziert und verwendet zusätzlich Standardvertragsklauseln. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DS-GVO. Weitere Informationen: [digitalocean.com/legal/privacy-policy](https://www.digitalocean.com/legal/privacy-policy).
 
 ### 16.2 Hosting der Website
 
-Unsere Website wird auf einem Server bei der **IONOS SE**, Elgendorfer Str. 57, 56410 Montabaur, bereitgestellt. Dabei werden die in Ziffer 8.4 genannten Daten verarbeitet; außerdem ruft die App dort den Spendenstand ab (Ziffer 8.1). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO. **[OFFEN: Wer betreibt den Server (eigener Vertrag mit IONOS oder Dienstleister, z. B. Atmanspacher)? Anbieter und Auftragsverarbeitungsvertrag bestätigen; ebenso Mail-Hosting für @democracy-deutschland.de.]**
+Unsere Website und unsere E-Mail-Postfächer unter @democracy-deutschland.de betreibt für uns die Atmanspacher **[OFFEN: vollständiger Name und Anschrift]** auf einem Server der **IONOS SE**, Elgendorfer Str. 57, 56410 Montabaur, im Rechenzentrum Frankfurt am Main. **[PRÜFEN: Läuft der Vertrag über die Schlund Technologies GmbH?]** Dabei werden die in Ziffer 8.4 genannten Daten und die Inhalte von E-Mails an uns verarbeitet; außerdem ruft die App dort den Spendenstand ab (Ziffer 8.1). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DS-GVO.
 
 ### 16.3 SMS-Versand zur Verifizierung
 
-Für den Versand der Bestätigungscodes nutzen wir den Dienst **SMSflatrate** (smsflatrate.net, Kloppe Media, Ansbacher Str. 85, 91541 Rothenburg ob der Tauber). Übermittelt werden Deine Mobilfunknummer und der Bestätigungscode. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DS-GVO. **[OFFEN: Ist SMSflatrate noch aktueller Anbieter? Anschrift, Auftragsverarbeitungsvertrag und Speicherdauer beim Anbieter bestätigen.]**
+Für den Versand der Bestätigungscodes nutzen wir den Dienst **SMSflatrate** (smsflatrate.net, Kloppe Media, Ansbacher Str. 85, 91541 Rothenburg ob der Tauber). Übermittelt werden Deine Mobilfunknummer und der Bestätigungscode. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DS-GVO.
 
 ### 16.4 Stripe (Zahlungsabwicklung)
 
@@ -297,23 +297,21 @@ Auf unserer Website binden wir Videos von **YouTube** (Google Ireland Ltd., Gord
 
 ### 16.11 Discord
 
-Auf unserer Website kannst Du per Klick ein Widget unserer **Discord**-Community laden (Discord Netherlands BV, Schiphol Boulevard 195, 1118 BG Schiphol, Niederlande). Erst nach dem Klick werden Daten (u. a. Deine IP-Adresse) an Discord übertragen, gegebenenfalls auch in die USA (Art. 6 Abs. 1 lit. a DS-GVO). **[OFFEN: Vertragspartner von Discord für EU-Nutzer:innen bestätigen.]** Weitere Informationen: [discord.com/privacy](https://discord.com/privacy).
+Auf unserer Website kannst Du per Klick ein Widget unserer **Discord**-Community laden (Discord Netherlands BV, Schiphol Boulevard 195, 1118 BG Schiphol, Niederlande). Erst nach dem Klick werden Daten (u. a. Deine IP-Adresse) an Discord übertragen, gegebenenfalls auch in die USA (Art. 6 Abs. 1 lit. a DS-GVO). Weitere Informationen: [discord.com/privacy](https://discord.com/privacy).
 
 ### 16.12 QR-Codes
 
-Unsere QR-Codes (z. B. auf Plakaten) führen über qr.democracy-deutschland.de zur App bzw. Website. Dabei speichern wir nur die Kennung des QR-Codes und den Zeitpunkt des Aufrufs, keine IP-Adressen. **[PRÜFEN: Server-Protokolle des QR-Dienstes.]**
+Unsere QR-Codes (z. B. auf Plakaten) führen über qr.democracy-deutschland.de zur App bzw. Website. Der QR-Dienst speichert nur die Kennung des QR-Codes und den Zeitpunkt des Aufrufs. Wie bei jedem Aufruf unserer Server entstehen Server-Protokolle mit IP-Adresse, Browserkennung und Herkunftsseite, die wir nach höchstens 14 Tagen löschen (Ziffer 5).
 
 ### 16.13 App-Stores (Apple App Store, Google Play)
 
 Bezug und Aktualisierung der App erfolgen über den Apple App Store bzw. Google Play. Die Betreiber – Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland, bzw. Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland – verarbeiten dabei in eigener Verantwortung Daten (z. B. Download- und Nutzungsstatistiken sowie plattformseitige Absturz- und Diagnoseberichte). Darauf haben wir keinen Einfluss; es gelten die Datenschutzbestimmungen von [Apple](https://www.apple.com/legal/privacy/) bzw. [Google](https://policies.google.com/privacy).
 
-**[OFFEN: Apollo GraphOS – wird `ENGINE_API_KEY` in Produktion genutzt? Falls ja, Abschnitt zu Apollo Graph Inc. (USA, Leistungsmetriken ohne Nutzerdaten) ergänzen.]**
-
 ---
 
 ## 17. Kinder und Jugendliche
 
-Die Informationsfunktionen der App stehen allen offen. Personen unter 16 Jahren benötigen für die Verifizierung, das Abstimmen und das Spenden die Zustimmung ihrer Erziehungsberechtigten. Wir bitten Eltern und Erziehungsberechtigte, die Online-Aktivitäten ihrer Kinder zu begleiten. **[PRÜFEN: Mindestalter mit dem Vorstand festlegen (bisher 7 Jahre in den alten Nutzungsbedingungen).]**
+Die Informationsfunktionen der App stehen allen offen. Personen unter 16 Jahren benötigen für die Verifizierung, das Abstimmen und das Spenden die Zustimmung ihrer Erziehungsberechtigten. Wir bitten Eltern und Erziehungsberechtigte, die Online-Aktivitäten ihrer Kinder zu begleiten.
 
 ---
 
