@@ -229,6 +229,8 @@ Du kannst den Newsletter jederzeit über den Abmeldelink in jeder E-Mail abbeste
 
 ## 13. Push-Benachrichtigungen
 
+**[OFFEN: Push soll sauber wiederhergestellt werden (eigener PR: Token nur nach Einwilligung, Löschung beim Ausschalten und bei ungültigen Token). Diese Ziffer beschreibt bis dahin den Rückfall „Push entfernt“ und wird an die Variante angepasst, die zum Start live ist.]**
+
 Wir versenden **keine Push-Benachrichtigungen**. Push-Token (Kennungen von Apple bzw. Google für Dein Gerät) aus früheren App-Versionen haben wir gelöscht, und wir nehmen keine neuen mehr an. Falls Du in den Einstellungen Benachrichtigungen erlaubst, betrifft das nur die Berechtigung auf Deinem Gerät. Sollten wir Push-Benachrichtigungen wieder einführen, informieren wir Dich vorher und holen Deine Einwilligung ein.
 
 Die Android-App enthält die Push-Komponente von Google (Firebase Cloud Messaging). Sie ist abgeschaltet: Die App meldet sich beim Start nicht bei Google an und erhält kein Push-Token.
