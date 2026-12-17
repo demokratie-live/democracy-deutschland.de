@@ -98,7 +98,7 @@ Die Zahlungsgebühr kannst Du freiwillig übernehmen; der Aufschlag wird Dir vor
 
 ### 5.3 Dauerspende und Kündigung
 
-Eine monatliche Spende wird jeden Monat am selben Tag wie die erste Abbuchung eingezogen. Du kannst sie jederzeit **zum Ende des laufenden Abrechnungsmonats** (also vor der nächsten Abbuchung) kündigen und ihren Betrag für künftige Abbuchungen ändern – in der App unter „Spenden → Dauerspende verwalten" oder auf jedem Gerät über den Link in Deiner Willkommens-E-Mail (Kundenportal von Stripe). Scheitern Abbuchungen wiederholt, beenden wir die Dauerspende und informieren Dich per E-Mail.
+Eine monatliche Spende wird jeden Monat am selben Tag wie die erste Abbuchung eingezogen. Du kannst sie jederzeit **zum Ende des laufenden Abrechnungsmonats** (also vor der nächsten Abbuchung) kündigen und ihren Betrag für künftige Abbuchungen ändern – in der App unter „Spenden → Dauerspende verwalten" oder auf jedem Gerät im Kundenportal von Stripe, in dem Du Dich mit Deiner E-Mail-Adresse per Link anmeldest. Scheitern Abbuchungen wiederholt, endet die Dauerspende; Stripe informiert Dich per E-Mail. **[PRÜFEN: Zahlungswiederholungen und Kunden-E-Mails im Stripe-Dashboard abgleichen; Anmeldelink zum Kundenportal auch auf der Spendenseite der Website verlinken.]**
 
 ### 5.4 Rückerstattung
 
@@ -106,11 +106,11 @@ Eine Spende ist eine Schenkung; ein gesetzliches Widerrufsrecht besteht nicht. H
 
 ### 5.5 Zuwendungsbestätigung
 
-Der DEMOCRACY Deutschland e.V. ist als gemeinnützig anerkannt. Für Spenden bis 300 € genügt dem Finanzamt Dein Zahlungsnachweis zusammen mit unserer Bestätigungs-E-Mail und unserem vereinfachten Zuwendungsnachweis (§ 50 Abs. 4 EStDV). Eine formale Zuwendungs- oder Sammelbestätigung erstellen wir auf Anfrage; dafür benötigen wir Deinen vollständigen Namen und Deine Anschrift.
+Der DEMOCRACY Deutschland e.V. ist als gemeinnützig anerkannt. Für Spenden bis 300 € genügt dem Finanzamt Dein Zahlungsnachweis (z. B. Kontoauszug oder Quittung) zusammen mit unserem vereinfachten Zuwendungsnachweis (§ 50 Abs. 4 EStDV). **[OFFEN: mit der Steuerberatung klären, ob die Quittung von Stripe als Zahlungsnachweis genügt.]** Eine formale Zuwendungs- oder Sammelbestätigung erstellen wir auf Anfrage; dafür benötigen wir Deinen vollständigen Namen und Deine Anschrift.
 
 ### 5.6 Kommunikation
 
-Bestätigungen und Informationen zu Spenden erhältst Du per E-Mail, sofern Du eine E-Mail-Adresse angegeben hast.
+Quittungen und Informationen zu Spenden schickt Dir unser Zahlungsdienstleister Stripe per E-Mail, sofern Du eine E-Mail-Adresse angegeben hast. Eigene E-Mails zu Spenden verschicken wir nicht.
 
 ---
 
