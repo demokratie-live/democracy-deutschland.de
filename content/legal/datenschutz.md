@@ -227,13 +227,31 @@ Du kannst den Newsletter jederzeit über den Abmeldelink in jeder E-Mail abbeste
 
 ---
 
-## 13. Push-Benachrichtigungen
+## 13. Push-Benachrichtigungen (Art. 6 Abs. 1 lit. a DS-GVO, § 25 Abs. 1 TDDDG)
 
-**[OFFEN: Push soll sauber wiederhergestellt werden (eigener PR: Token nur nach Einwilligung, Löschung beim Ausschalten und bei ungültigen Token). Diese Ziffer beschreibt bis dahin den Rückfall „Push entfernt“ und wird an die Variante angepasst, die zum Start live ist.]**
+**[OFFEN: gilt, sobald Push live ist (Opt-in, siehe ToDo-Liste Paket 4). Sonst zurück auf „Push entfernt“.]**
 
-Wir versenden **keine Push-Benachrichtigungen**. Push-Token (Kennungen von Apple bzw. Google für Dein Gerät) aus früheren App-Versionen haben wir gelöscht, und wir nehmen keine neuen mehr an. Falls Du in den Einstellungen Benachrichtigungen erlaubst, betrifft das nur die Berechtigung auf Deinem Gerät. Sollten wir Push-Benachrichtigungen wieder einführen, informieren wir Dich vorher und holen Deine Einwilligung ein.
+Push-Benachrichtigungen sind aus, bis Du sie einschaltest. Die App fragt einmal, nachdem Du zum ersten Mal abgestimmt hast. Danach schaltest Du sie in den Einstellungen ein und aus, jede Art einzeln:
 
-Die Android-App enthält die Push-Komponente von Google (Firebase Cloud Messaging). Sie ist abgeschaltet: Die App meldet sich beim Start nicht bei Google an und erhält kein Push-Token.
+- das offizielle Ergebnis zu Vorgängen, über die Du abgestimmt hast oder denen Du mit der Glocke folgst,
+- sonntags eine Ankündigung der kommenden Sitzungswoche,
+- werktags in der Sitzungswoche eine Abstimmung, bei der Du noch nicht mitgemacht hast (nur mit verifizierter Nummer),
+- werktags außerhalb der Sitzungswochen einen der 100 beliebtesten Vorgänge, bei dem Du noch nicht mitgemacht hast (nur mit verifizierter Nummer).
+
+**Was wir speichern.** Erst wenn Du Push einschaltest und Dein Gerät es erlaubt, holt die App bei Apple (iPhone) bzw. Google (Android) eine Kennung für Dein Gerät, das Push-Token, und schickt sie an unseren Server. Dort steht sie bei Deinem Gerät, zusammen mit Deinen Push-Einstellungen. Wir löschen das Token, wenn Du Push ausschaltest, die Erlaubnis in den Geräte-Einstellungen entziehst oder die App neu installierst, und wenn Apple oder Google es als ungültig melden. Zu jeder verschickten Benachrichtigung speichern wir Token, Titel, Text und Vorgang höchstens 35 Tage, damit dieselbe Nachricht nicht zweimal kommt. Push-Token aus früheren App-Versionen haben wir vor dem Neustart gelöscht.
+
+**Versand über Apple und Google.** Jede Benachrichtigung geht über den Push-Dienst von Apple (Apple Push Notification service) bzw. Google (Firebase Cloud Messaging) an Dein Gerät. Dabei erhalten Apple bzw. Google das Push-Token, Titel und Text der Nachricht und die Nummer des Vorgangs, gegebenenfalls auch in den USA (siehe 4.2). Sie können das Token Deinem Gerät und Deinem Apple- bzw. Google-Konto zuordnen.
+
+**Hinweis: Was Apple und Google daraus ablesen können.** Benachrichtigungen gehen nur an die, die sie betreffen. Deshalb verrät schon, wer welche bekommt, etwas:
+
+- Ein Ergebnis zu einem Vorgang bekommst Du nur, wenn Du darüber abgestimmt hast oder ihm folgst. Welches von beiden, ist nicht zu erkennen; der Titel ist für alle gleich.
+- Eine Erinnerung zu einem Vorgang bekommst Du nur, wenn Deine Nummer verifiziert ist und Du dort noch nicht abgestimmt hast.
+
+Wie Du abgestimmt hast, steht in keiner Benachrichtigung. Wenn Du das nicht möchtest, lass die betreffende Art ausgeschaltet.
+
+**Widerruf.** Du kannst Push jederzeit in der App oder in den Einstellungen Deines Geräts ausschalten; damit widerrufst Du Deine Einwilligung.
+
+Die Android-App enthält die Push-Komponente von Google (Firebase Cloud Messaging). Sie meldet sich erst bei Google an, wenn Du Push einschaltest.
 
 ---
 
@@ -247,7 +265,7 @@ Wir treffen keine Entscheidungen, die ausschließlich auf einer automatisierten 
 
 **Website:** Wir setzen keine Cookies, keine Analyse- oder Tracking-Werkzeuge und keine Schriftarten von Drittanbietern ein. Videos (YouTube) und das Discord-Widget werden erst geladen, wenn Du sie anklickst (siehe Ziffer 16.10 und 16.11). Schließt Du auf der Startseite den Hinweis auf unser Spendenkonto, merkt sich Dein Browser das im lokalen Speicher (localStorage), ohne personenbezogene Daten.
 
-**App:** Die App speichert auf Deinem Gerät nur, was für ihre Funktion erforderlich ist (§ 25 Abs. 2 Nr. 2 TDDDG): im App-Speicher Zugangs-Token, den Hashwert Deiner Telefonnummer und Einstellungen (z. B. gewählter Wahlkreis), im Schlüsselbund Deine Abstimmungsquittungen und – bei einer Dauerspende – den Spender-Schlüssel mit der Nummer der Dauerspende. Für die Gerätekennung greift die App auf die Geräte-ID Deines Smartphones zu und überträgt nur deren Hashwert. Dies ist **keine Werbe-ID**; ein geräte- oder app-übergreifendes Tracking findet nicht statt.
+**App:** Die App speichert auf Deinem Gerät nur, was für ihre Funktion erforderlich ist (§ 25 Abs. 2 Nr. 2 TDDDG): im App-Speicher Zugangs-Token, den Hashwert Deiner Telefonnummer, Einstellungen (z. B. gewählter Wahlkreis) und – wenn Du Push eingeschaltet hast – das Push-Token (siehe 13), im Schlüsselbund Deine Abstimmungsquittungen und – bei einer Dauerspende – den Spender-Schlüssel mit der Nummer der Dauerspende. Für die Gerätekennung greift die App auf die Geräte-ID Deines Smartphones zu und überträgt nur deren Hashwert. Dies ist **keine Werbe-ID**; ein geräte- oder app-übergreifendes Tracking findet nicht statt.
 
 In der App setzen wir **keine** Analyse-, Tracking- oder Absturzberichts-SDKs ein. Absturz- und Diagnosedaten entstehen gegebenenfalls nur plattformseitig bei Apple bzw. Google (siehe Ziffer 16.13). Während einer Spende verarbeitet das Stripe-SDK Geräte- und Verbindungsdaten zur Betrugsprävention (siehe Ziffer 11.1).
 
