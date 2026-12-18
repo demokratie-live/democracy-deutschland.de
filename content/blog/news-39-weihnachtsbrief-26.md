@@ -3,8 +3,8 @@ wpId: 953
 guid: "https://democracy-deutschland.de/blog/?p=953"
 title: "News #39 – Weihnachtsbrief '26"
 slug: news-39-weihnachtsbrief-26
-date: "2026-12-08T14:00:00"
-modified: "2026-12-08T14:00:00"
+date: "2026-12-19T14:00:00"
+modified: "2026-12-19T14:00:00"
 author: marius
 categories: [newsletter]
 tags: []
