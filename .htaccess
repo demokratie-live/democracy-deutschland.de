@@ -193,6 +193,8 @@ RewriteCond %{QUERY_STRING} (?:^|&)p=935(?:&|$)
 RewriteRule ^blog/(?:index\.php)?$ /blog/2025/12/news-38-weihnachtsbrief-25/? [R=301,L]
 RewriteCond %{QUERY_STRING} (?:^|&)p=952(?:&|$)
 RewriteRule ^blog/(?:index\.php)?$ /blog/2026/06/spendenkonto-zieht-um/? [R=301,L]
+RewriteCond %{QUERY_STRING} (?:^|&)p=953(?:&|$)
+RewriteRule ^blog/(?:index\.php)?$ /blog/2026/12/news-39-weihnachtsbrief-26/? [R=301,L]
 # Unknown post IDs: 404 like WordPress
 RewriteCond %{QUERY_STRING} (?:^|&)p=[0-9]+(?:&|$)
 RewriteRule ^blog/(?:index\.php)?$ - [R=404]
