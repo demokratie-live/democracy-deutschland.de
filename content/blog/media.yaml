@@ -1911,3 +1911,32 @@
       file: Spendenkonto2-1280x710.jpg
       width: 1280
       height: 710
+- id: 968
+  file: /blog/wp-content/uploads/2026/12/Dez-39.jpg
+  width: 1600
+  height: 888
+  sizes:
+    - name: medium
+      file: Dez-39-300x167.jpg
+      width: 300
+      height: 167
+    - name: large
+      file: Dez-39-1024x568.jpg
+      width: 1024
+      height: 568
+    - name: medium_large
+      file: Dez-39-768x426.jpg
+      width: 768
+      height: 426
+    - name: 1536x1536
+      file: Dez-39-1536x852.jpg
+      width: 1536
+      height: 852
+    - name: post-image
+      file: Dez-39-900x500.jpg
+      width: 900
+      height: 500
+    - name: post-image-cover
+      file: Dez-39-1280x710.jpg
+      width: 1280
+      height: 710
