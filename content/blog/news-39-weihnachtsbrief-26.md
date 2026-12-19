@@ -87,7 +87,7 @@ Für Dich heißt das: **schnellere Ladezeiten** und **mehr Privatsphäre**, denn
 Woran wir gerade arbeiten: die **Wiedereinführung der Spendenfunktion in der App.**\
 Vielleicht kannst Du Dich noch erinnern? Als wir 2018 mit der DEMOCRACY App gestartet sind, gab es einen PayPal-Spenden-Button in der App. Die Verwendung dieses Buttons hat uns 2019 der App Store und Anfang 2020 dann auch der Play Store – durch Nichtzulassung unserer Apps – untersagt. Seither wuchsen unsere Spenden leider nicht mehr proportional zu unserer Nutzerentwicklung.
 
-Wir sind drangeblieben und haben die Stores in regelmäßigen Abständen genervt – mit dem Ergebnis, dass 7 Jahre später jetzt auch deutsche gemeinnützige Organisation Spenden sammeln dürfen. Ergo: **Bald kannst Du DEMOCRACY direkt in der App spenden**, einmalig oder monatlich, mit Apple Pay, Google Pay, Karte, SEPA-Lastschrift oder PayPal.
+Wir sind drangeblieben und haben die Stores in regelmäßigen Abständen genervt – mit dem Ergebnis, dass 7 Jahre später jetzt auch deutsche gemeinnützige Organisationen Spenden sammeln dürfen. Ergo: **Bald kannst Du DEMOCRACY direkt in der App spenden**, einmalig oder monatlich, mit Apple Pay, Google Pay, Karte, SEPA-Lastschrift oder PayPal.
 
 Deine auf diese Weise initiierte monatliche Spende (Patenschaft) kannst Du dann **ebenfalls in der App ändern oder beenden**.
 
